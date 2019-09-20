@@ -13,17 +13,17 @@
 
 # Features
 ## Interacción con la interfaz
-1
-3
-4
-9
-11
+1 -
+3 -
+4 -
+9 -
+11 
 ## GUI
-2
+2 -
 6
 ## Circuito lógico
-5
-7
+5 -
+7 -
 10
 ## Restaurar
 8
