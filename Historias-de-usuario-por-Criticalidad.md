@@ -1,3 +1,1 @@
-![yes](https://www.canva.com/design/DADl_tABFyI/lhbU7Xb2F6VTIbjQOf75BQ/edit?category=tACZCp5JRWg)
-
-![hgj](https://www.canva.com/design/DADl_tABFyI/lhbU7Xb2F6VTIbjQOf75BQ/edit?category=tACZCp5JRWg)
+![Historias de usuario ordenadas respecto  la criticalidad encontrada](https://FALCH2000/Proyecto-I/tree/master/Proyect%20Images)
