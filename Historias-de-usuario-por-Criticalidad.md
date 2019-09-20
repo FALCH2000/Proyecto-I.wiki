@@ -1,1 +1,1 @@
-![Imagen](https://github.com/FALCH2000/Proyecto-I/blob/master/Proyect%20Images/tabrna%20cl%C3%A1sica.png)
+![Se presentan las historias de usuario ordenadas de acuerdo a su criticalidad encontrada](https://github.com/FALCH2000/Proyecto-I/blob/master/Proyect%20Images/tabrna%20cl%C3%A1sica.png)
